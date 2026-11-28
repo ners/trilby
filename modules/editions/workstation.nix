@@ -7,7 +7,6 @@ lib.optionalAttrs (trilby.hostSystem.kernel.name == "linux") ({
     profiles.fonts
     profiles.geoclue
     profiles.gnome
-    profiles.libreoffice
     profiles.mimetypes
     profiles.pipewire
     profiles.sway
